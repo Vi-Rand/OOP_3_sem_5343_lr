@@ -1,0 +1,20 @@
+# Настройка визуализации: режим сущность символ цвет
+# режимы:   standard enemies impassable status_cells
+# сущности: player enemy wall floor rough unknown status
+#           (у status используется только цвет подсветки)
+# цвета:    none red green yellow blue magenta cyan white
+#           red_bg green_bg yellow_bg blue_bg magenta_bg cyan_bg
+standard player @ green
+standard enemy R red
+standard wall # none
+standard floor . none
+standard rough ~ yellow
+standard unknown ? none
+enemies player @ green
+enemies enemy R red_bg
+impassable player @ green
+impassable enemy R none
+impassable wall X magenta_bg
+status_cells player @ green
+status_cells enemy R none
+status_cells status . cyan_bg
